@@ -1,0 +1,1900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PNB – Punjab National Bank | Open Account Online</title>
+
+  <!-- SEO & Social Meta Tags -->
+  <meta name="description" content="Open your Punjab National Bank (PNB) savings, current, or fixed deposit account online in minutes. Secure, fast, and paperless account opening process." />
+  <meta name="keywords" content="PNB account opening, Punjab National Bank, online bank account, savings account, current account, FD account, zero balance account, India bank" />
+  <meta name="author" content="Punjab National Bank" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#1a3c6e" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Open Bank Account Online – Punjab National Bank" />
+  <meta property="og:description" content="Open a PNB bank account instantly. Choose from Savings, Current, Salary, or Fixed Deposit accounts. 100% digital, paperless process." />
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/en/8/8a/Punjab_National_Bank_logo.png" />
+  <meta property="og:url" content="https://www.pnbindia.in/open-account" />
+  <meta property="og:site_name" content="Punjab National Bank" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Open Bank Account – PNB India" />
+  <meta name="twitter:description" content="Fast, secure, paperless account opening with Punjab National Bank." />
+  <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/en/8/8a/Punjab_National_Bank_logo.png" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://www.pnbindia.in/open-account" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BankOrCreditUnion",
+    "name": "Punjab National Bank",
+    "url": "https://www.pnbindia.in",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/8/8a/Punjab_National_Bank_logo.png",
+    "description": "Online account opening portal for Punjab National Bank",
+    "areaServed": "IN",
+    "sameAs": ["https://twitter.com/pnbindia", "https://www.facebook.com/pnbindia"]
+  }
+  </script>
+
+  <style>
+    /* ── CSS Variables ── */
+    :root {
+      --pnb-blue: #1a3c8f;
+      --pnb-blue2: #2457c5;
+      --pnb-red: #c0181a;
+      --pnb-red2: #e02020;
+      --pnb-mix: #8b1a6e;
+      --pnb-gold: #f39c12;
+      --pnb-light: #edf1fd;
+      --pnb-light-red: #fdedf0;
+      --bg: #f2f4f8;
+      --surface: #ffffff;
+      --surface2: #f6f8fc;
+      --text: #12152e;
+      --text-muted: #5a6070;
+      --border: #d0d6e8;
+      --shadow: 0 4px 28px rgba(26,60,143,0.12);
+      --radius: 14px;
+      --radius-sm: 8px;
+      --transition: 0.25s cubic-bezier(.4,0,.2,1);
+      --step-active: #1a3c8f;
+      --step-done: #1a9655;
+      --input-bg: #f6f8fc;
+      --navbar-bg: linear-gradient(100deg, #1a3c8f 0%, #7b1a2a 55%, #c0181a 100%);
+      --navbar-text: #ffffff;
+      --btn-grad: linear-gradient(90deg, #1a3c8f 0%, #c0181a 100%);
+      --btn-grad-hover: linear-gradient(90deg, #15306e 0%, #a01418 100%);
+      --hero-grad: linear-gradient(135deg, #1a3c8f 0%, #7b1a2a 45%, #c0181a 100%);
+      --accent-grad: linear-gradient(135deg, #2457c5, #c0181a);
+    }
+    [data-theme="dark"] {
+      --bg: #0a0d18;
+      --surface: #13172a;
+      --surface2: #1a1f34;
+      --text: #e6eaf8;
+      --text-muted: #8892b0;
+      --border: #252a45;
+      --shadow: 0 4px 28px rgba(0,0,0,0.45);
+      --pnb-light: #161e3a;
+      --pnb-light-red: #2a1020;
+      --input-bg: #0e1120;
+      --navbar-bg: linear-gradient(100deg, #0e1f55 0%, #4a0f1a 55%, #7a0f0f 100%);
+      --navbar-text: #e6eaf8;
+      --btn-grad: linear-gradient(90deg, #1a3c8f 0%, #c0181a 100%);
+      --btn-grad-hover: linear-gradient(90deg, #2457c5 0%, #e02020 100%);
+      --hero-grad: linear-gradient(135deg, #0e1f55 0%, #4a0f1a 45%, #7a0f0f 100%);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      transition: background var(--transition), color var(--transition);
+    }
+
+    /* ── NAVBAR ── */
+    .navbar {
+      background: var(--navbar-bg);
+      background: linear-gradient(100deg, #1a3c8f 0%, #7b1a2a 55%, #c0181a 100%);
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.25);
+    }
+    .navbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+    .navbar-logo {
+      width: 44px;
+      height: 44px;
+      background: #fff;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 18px;
+      color: var(--pnb-blue);
+      letter-spacing: -1px;
+    }
+    .navbar-title {
+      color: #fff;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+    .navbar-title span {
+      display: block;
+      font-size: 10px;
+      font-weight: 400;
+      opacity: 0.75;
+      letter-spacing: 1px;
+    }
+    .navbar-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .nav-lang {
+      color: rgba(255,255,255,0.8);
+      font-size: 13px;
+      cursor: pointer;
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid rgba(255,255,255,0.2);
+      background: transparent;
+      transition: var(--transition);
+    }
+    .nav-lang:hover { background: rgba(255,255,255,0.1); }
+    .theme-toggle {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 8px;
+      color: #fff;
+      cursor: pointer;
+      font-size: 18px;
+      width: 38px;
+      height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+    .theme-toggle:hover { background: rgba(255,255,255,0.2); }
+
+    /* Three-dot menu */
+    .dots-btn {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 8px;
+      color: #fff;
+      cursor: pointer;
+      font-size: 20px;
+      width: 38px;
+      height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      transition: var(--transition);
+    }
+    .dots-btn:hover { background: rgba(255,255,255,0.22); }
+    .dots-menu {
+      position: absolute;
+      top: 48px;
+      right: 0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow);
+      min-width: 220px;
+      z-index: 2000;
+      overflow: hidden;
+      display: none;
+    }
+    .dots-menu.open { display: block; }
+    .dots-menu-header {
+      padding: 14px 18px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--border);
+    }
+    .dots-menu-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 18px;
+      cursor: pointer;
+      font-size: 14px;
+      color: var(--text);
+      transition: background var(--transition);
+      border: none;
+      background: none;
+      width: 100%;
+      text-align: left;
+    }
+    .dots-menu-item:hover { background: var(--pnb-light); color: var(--pnb-blue); }
+    .dots-menu-item .icon { font-size: 18px; width: 24px; }
+    .dots-menu-divider { height: 1px; background: var(--border); margin: 4px 0; }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(135deg, #1a3c8f 0%, #7b1a2a 45%, #c0181a 100%);
+      padding: 48px 24px 36px;
+      text-align: center;
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M0 0h40v40H0V0zm40 40h40v40H40V40zm0-40h2l-2 2V0zm0 4l4-4h2l-6 6V4zm0 4l8-8h2L40 10V8zm0 4L52 0h2L40 14v-2zm0 4L56 0h2L40 18v-2zm0 4L60 0h2L40 22v-2zm0 4L64 0h2L40 26v-2zm0 4L68 0h2L40 30v-2zm0 4L72 0h2L40 34v-2zm0 4L76 0h2L40 38v-2zm0 4L80 0v2L42 40h-2zm4 0L80 4v2L46 40h-2zm4 0L80 8v2L50 40h-2zm4 0l28-28v2L54 40h-2zm4 0l24-24v2L58 40h-2zm4 0l20-20v2L62 40h-2zm4 0l16-16v2L66 40h-2zm4 0l12-12v2L70 40h-2zm4 0l8-8v2l-6 6h-2zm4 0l4-4v2l-2 2h-2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 20px;
+      padding: 5px 14px;
+      font-size: 12px;
+      margin-bottom: 16px;
+      backdrop-filter: blur(4px);
+    }
+    .hero h1 {
+      font-size: clamp(22px, 5vw, 36px);
+      font-weight: 800;
+      margin-bottom: 10px;
+      letter-spacing: -0.5px;
+    }
+    .hero p {
+      font-size: 15px;
+      opacity: 0.85;
+      max-width: 500px;
+      margin: 0 auto 24px;
+    }
+    .hero-trust {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      opacity: 0.85;
+    }
+
+    /* ── ACCOUNT TYPE CARDS ── */
+    .section-title {
+      text-align: center;
+      margin: 36px 24px 20px;
+    }
+    .section-title h2 {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .section-title p { color: var(--text-muted); font-size: 14px; margin-top: 4px; }
+
+    .account-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      max-width: 1100px;
+      margin: 0 auto 32px;
+      padding: 0 20px;
+    }
+    .acc-card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 18px;
+      cursor: pointer;
+      transition: var(--transition);
+      position: relative;
+      text-align: center;
+    }
+    .acc-card:hover { border-color: var(--pnb-blue); box-shadow: 0 4px 20px rgba(26,60,110,0.12); transform: translateY(-2px); }
+    .acc-card.selected { border-color: var(--pnb-blue); background: var(--pnb-light); }
+    .acc-card.selected::after {
+      content: '✓';
+      position: absolute;
+      top: 10px;
+      right: 12px;
+      width: 22px;
+      height: 22px;
+      background: var(--pnb-blue);
+      border-radius: 50%;
+      color: #fff;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+    }
+    .acc-icon { font-size: 32px; margin-bottom: 10px; }
+    .acc-name { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+    .acc-desc { font-size: 12px; color: var(--text-muted); }
+    .acc-badge {
+      display: inline-block;
+      font-size: 10px;
+      padding: 2px 8px;
+      border-radius: 10px;
+      margin-top: 8px;
+      font-weight: 600;
+    }
+    .badge-popular { background: #fef3c7; color: #b45309; }
+    .badge-new { background: #d1fae5; color: #065f46; }
+    .badge-premium { background: #e0e7ff; color: #4338ca; }
+
+    /* ── STEPPER ── */
+    .stepper-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 20px 40px;
+    }
+    .stepper {
+      display: flex;
+      align-items: center;
+      margin-bottom: 32px;
+      overflow-x: auto;
+      gap: 0;
+      padding-bottom: 4px;
+    }
+    .step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex: 1;
+      min-width: 80px;
+      position: relative;
+    }
+    .step:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      top: 18px;
+      left: 55%;
+      right: -45%;
+      height: 3px;
+      background: var(--border);
+      z-index: 0;
+      transition: background var(--transition);
+    }
+    .step.done:not(:last-child)::after { background: var(--step-done); }
+    .step-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--border);
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 15px;
+      z-index: 1;
+      transition: var(--transition);
+      position: relative;
+    }
+    .step.active .step-num { background: var(--pnb-blue); color: #fff; box-shadow: 0 0 0 4px rgba(26,60,110,0.15); }
+    .step.done .step-num { background: var(--step-done); color: #fff; }
+    .step-label {
+      font-size: 11px;
+      margin-top: 6px;
+      color: var(--text-muted);
+      font-weight: 500;
+      text-align: center;
+      white-space: nowrap;
+    }
+    .step.active .step-label { color: var(--pnb-blue); font-weight: 700; }
+    .step.done .step-label { color: var(--step-done); }
+
+    /* ── FORM CARD ── */
+    .form-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+    }
+    .form-section-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--pnb-blue);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .form-section-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 24px; }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    @media(max-width: 560px) { .form-row { grid-template-columns: 1fr; } }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 7px;
+    }
+    label .req { color: var(--pnb-red); }
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      background: var(--input-bg);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      color: var(--text);
+      transition: border-color var(--transition), box-shadow var(--transition);
+      outline: none;
+      font-family: inherit;
+    }
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--pnb-blue);
+      box-shadow: 0 0 0 3px rgba(26,60,110,0.12);
+    }
+    input.error { border-color: var(--pnb-red); }
+    .error-msg { color: var(--pnb-red); font-size: 12px; margin-top: 4px; }
+
+    /* Phone input */
+    .phone-wrap { display: flex; gap: 8px; }
+    .phone-flag {
+      padding: 12px 10px;
+      background: var(--input-bg);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .phone-wrap input { flex: 1; }
+
+    /* ── OTP SECTION ── */
+    .otp-section {
+      background: var(--pnb-light);
+      border: 1.5px solid var(--pnb-blue);
+      border-radius: var(--radius);
+      padding: 24px;
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    .otp-section h3 { font-size: 16px; color: var(--pnb-blue); margin-bottom: 8px; }
+    .otp-section p { font-size: 13px; color: var(--text-muted); margin-bottom: 18px; }
+    .otp-inputs {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .otp-inputs input {
+      width: 48px;
+      height: 52px;
+      text-align: center;
+      font-size: 22px;
+      font-weight: 700;
+      border-radius: 10px;
+      padding: 0;
+      letter-spacing: 0;
+    }
+    .otp-timer { font-size: 13px; color: var(--text-muted); }
+    .otp-timer span { color: var(--pnb-red); font-weight: 700; }
+    .otp-resend {
+      background: none;
+      border: none;
+      color: var(--pnb-blue);
+      font-size: 13px;
+      cursor: pointer;
+      font-weight: 600;
+      text-decoration: underline;
+    }
+    .otp-resend:disabled { opacity: 0.4; cursor: default; }
+    .send-otp-btn {
+      background: var(--pnb-blue);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius-sm);
+      padding: 12px 22px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: var(--transition);
+      margin-top: 4px;
+    }
+    .send-otp-btn:hover { background: #15326a; transform: translateY(-1px); }
+    .send-otp-btn:disabled { opacity: 0.5; cursor: default; transform: none; }
+
+    /* ── BUTTONS ── */
+    .btn-row { display: flex; gap: 12px; justify-content: space-between; margin-top: 28px; flex-wrap: wrap; }
+    .btn {
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      letter-spacing: 0.3px;
+    }
+    .btn-primary { background: var(--pnb-blue); color: #fff; flex: 1; justify-content: center; }
+    .btn-primary:hover { background: #15326a; transform: translateY(-1px); box-shadow: 0 4px 16px rgba(26,60,110,0.3); }
+    .btn-outline { background: transparent; border: 2px solid var(--pnb-blue); color: var(--pnb-blue); }
+    .btn-outline:hover { background: var(--pnb-light); }
+    .btn-success { background: #27ae60; color: #fff; flex: 1; justify-content: center; font-size: 16px; }
+    .btn-success:hover { background: #219150; transform: translateY(-1px); }
+    .btn:disabled { opacity: 0.5; cursor: default; transform: none; }
+
+    /* ── UPLOAD ZONE ── */
+    .upload-zone {
+      border: 2px dashed var(--border);
+      border-radius: var(--radius-sm);
+      padding: 24px 16px;
+      text-align: center;
+      cursor: pointer;
+      transition: var(--transition);
+      background: var(--input-bg);
+    }
+    .upload-zone:hover, .upload-zone.dragover {
+      border-color: var(--pnb-blue);
+      background: var(--pnb-light);
+    }
+    .upload-zone input { display: none; }
+    .upload-icon { font-size: 32px; margin-bottom: 8px; }
+    .upload-zone p { font-size: 13px; color: var(--text-muted); }
+    .upload-zone .link { color: var(--pnb-blue); font-weight: 600; }
+    .uploaded-file {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 8px 12px;
+      margin-top: 8px;
+      font-size: 13px;
+    }
+    .uploaded-file .remove { margin-left: auto; cursor: pointer; color: var(--pnb-red); }
+
+    /* ── REVIEW SECTION ── */
+    .review-table { width: 100%; border-collapse: collapse; }
+    .review-table tr { border-bottom: 1px solid var(--border); }
+    .review-table td { padding: 11px 0; font-size: 14px; }
+    .review-table td:first-child { color: var(--text-muted); width: 45%; }
+    .review-table td:last-child { color: var(--text); font-weight: 500; }
+    .review-section { margin-bottom: 24px; }
+    .review-section-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--pnb-blue);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--pnb-blue);
+    }
+
+    /* ── CHECKBOX ── */
+    .checkbox-group {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      margin-bottom: 14px;
+    }
+    .checkbox-group input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--pnb-blue);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .checkbox-group label { font-size: 13px; color: var(--text-muted); margin: 0; font-weight: 400; cursor: pointer; }
+
+    /* ── SUCCESS SCREEN ── */
+    .success-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 40px 28px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      max-width: 580px;
+      margin: 0 auto;
+    }
+    .success-icon {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, #27ae60, #2ecc71);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+      margin: 0 auto 20px;
+      box-shadow: 0 8px 32px rgba(39,174,96,0.3);
+    }
+    .success-card h2 { font-size: 24px; font-weight: 800; margin-bottom: 8px; color: var(--text); }
+    .success-card p { font-size: 14px; color: var(--text-muted); margin-bottom: 20px; }
+    .account-number-box {
+      background: var(--pnb-light);
+      border: 1.5px solid var(--pnb-blue);
+      border-radius: var(--radius-sm);
+      padding: 18px;
+      margin: 20px 0;
+    }
+    .account-number-box .label { font-size: 12px; color: var(--text-muted); margin-bottom: 4px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+    .account-number-box .number { font-size: 28px; font-weight: 900; color: var(--pnb-blue); letter-spacing: 3px; }
+    .next-steps { text-align: left; background: var(--surface2); border-radius: var(--radius-sm); padding: 18px; margin-top: 20px; }
+    .next-steps h4 { font-size: 14px; font-weight: 700; margin-bottom: 12px; color: var(--text); }
+    .next-step-item { display: flex; gap: 10px; font-size: 13px; color: var(--text-muted); margin-bottom: 10px; }
+    .next-step-item .dot { width: 20px; height: 20px; background: var(--pnb-blue); border-radius: 50%; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+
+    /* ── TOAST ── */
+    .toast-container {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .toast {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--pnb-blue);
+      border-radius: var(--radius-sm);
+      padding: 14px 18px;
+      box-shadow: var(--shadow);
+      font-size: 14px;
+      max-width: 320px;
+      animation: slideIn 0.3s ease;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      color: var(--text);
+    }
+    .toast.success { border-left-color: #27ae60; }
+    .toast.error { border-left-color: var(--pnb-red); }
+    @keyframes slideIn { from { transform: translateX(60px); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+
+    /* ── MODAL ── */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+      z-index: 5000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      backdrop-filter: blur(4px);
+    }
+    .modal-overlay.open { display: flex; }
+    .modal {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      max-width: 480px;
+      width: 100%;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+      animation: modalIn 0.25s ease;
+    }
+    @keyframes modalIn { from { transform: scale(0.95); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    .modal h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .modal p { font-size: 14px; color: var(--text-muted); margin-bottom: 20px; }
+    .modal-close { position: absolute; top: 12px; right: 14px; font-size: 20px; cursor: pointer; background: none; border: none; color: var(--text); }
+
+    /* ── SETTINGS MODAL ── */
+    .settings-section { margin-bottom: 24px; }
+    .settings-section h4 { font-size: 13px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
+    .settings-item { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border); }
+    .settings-item:last-child { border-bottom: none; }
+    .settings-label { font-size: 14px; color: var(--text); }
+    .settings-label small { display: block; font-size: 12px; color: var(--text-muted); }
+    .toggle-switch { position: relative; width: 44px; height: 24px; }
+    .toggle-switch input { opacity: 0; width: 0; height: 0; }
+    .toggle-slider {
+      position: absolute;
+      inset: 0;
+      background: var(--border);
+      border-radius: 24px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .toggle-slider::before {
+      content: '';
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      left: 3px;
+      bottom: 3px;
+      background: #fff;
+      border-radius: 50%;
+      transition: var(--transition);
+    }
+    .toggle-switch input:checked + .toggle-slider { background: var(--pnb-blue); }
+    .toggle-switch input:checked + .toggle-slider::before { transform: translateX(20px); }
+
+    /* ── PROGRESS BAR ── */
+    .progress-bar {
+      height: 4px;
+      background: var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+      margin-bottom: 28px;
+    }
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--pnb-blue), #4a90e2);
+      border-radius: 4px;
+      transition: width 0.5s ease;
+    }
+
+    /* ── FOOTER ── */
+    .footer {
+      background: var(--pnb-blue);
+      color: rgba(255,255,255,0.75);
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+      margin-top: 48px;
+    }
+    .footer a { color: rgba(255,255,255,0.9); }
+
+    /* ── HIDDEN ── */
+    .hidden { display: none !important; }
+
+    /* ── RESPONSIVE ── */
+    @media(max-width: 480px) {
+      .form-card { padding: 20px 16px; }
+      .otp-inputs input { width: 40px; height: 46px; font-size: 20px; }
+      .btn { padding: 12px 18px; font-size: 14px; }
+      .navbar-title { font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════ NAVBAR ══════════════ -->
+<nav class="navbar">
+  <a class="navbar-brand" href="#">
+    <div class="navbar-logo">PNB</div>
+    <div class="navbar-title">
+      Punjab National Bank
+      <span>EST. 1894 • INDIA'S PRIDE</span>
+    </div>
+  </a>
+  <div class="navbar-right">
+    <button class="nav-lang" onclick="toggleLang()" title="Language">🌐 हिंदी</button>
+    <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn" title="Toggle Dark/Light Mode">🌙</button>
+    <div style="position:relative;">
+      <button class="dots-btn" onclick="toggleDotsMenu()" title="More options" aria-label="More options">⋮</button>
+      <div class="dots-menu" id="dotsMenu">
+        <div class="dots-menu-header">Menu & Services</div>
+        <button class="dots-menu-item" onclick="openModal('settings')"><span class="icon">⚙️</span> Settings</button>
+        <button class="dots-menu-item" onclick="openModal('services')"><span class="icon">🏦</span> Our Services</button>
+        <button class="dots-menu-item" onclick="openModal('branches')"><span class="icon">📍</span> Find Branch / ATM</button>
+        <button class="dots-menu-item" onclick="openModal('help')"><span class="icon">🆘</span> Help & Support</button>
+        <div class="dots-menu-divider"></div>
+        <button class="dots-menu-item" onclick="openModal('rates')"><span class="icon">📈</span> Interest Rates</button>
+        <button class="dots-menu-item" onclick="openModal('calculator')"><span class="icon">🧮</span> EMI Calculator</button>
+        <div class="dots-menu-divider"></div>
+        <button class="dots-menu-item" onclick="toggleTheme()"><span class="icon">🌓</span> Dark / Light Mode</button>
+        <button class="dots-menu-item" onclick="openModal('about')"><span class="icon">ℹ️</span> About PNB</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════ HERO ══════════════ -->
+<div class="hero">
+  <div class="hero-badge">🏆 India's No.1 Public Sector Bank</div>
+  <h1>Open Your Bank Account Online</h1>
+  <p>100% digital, paperless account opening in under 5 minutes. No branch visit required.</p>
+  <div class="hero-trust">
+    <div class="trust-item">✅ RBI Regulated</div>
+    <div class="trust-item">🔒 256-bit SSL Secure</div>
+    <div class="trust-item">⚡ Instant Activation</div>
+    <div class="trust-item">📱 Digital KYC</div>
+  </div>
+</div>
+
+<!-- ══════════════ ACCOUNT TYPE SELECTION ══════════════ -->
+<div id="accountTypeSection">
+  <div class="section-title">
+    <h2>Choose Account Type</h2>
+    <p>Select the account that best suits your financial needs</p>
+  </div>
+  <div class="account-grid" id="accountGrid">
+    <div class="acc-card" data-type="savings" onclick="selectAccount(this,'savings')">
+      <div class="acc-icon">💰</div>
+      <div class="acc-name">Savings Account</div>
+      <div class="acc-desc">For individuals & families. Earn interest on balance.</div>
+      <div class="acc-badge badge-popular">⭐ Most Popular</div>
+    </div>
+    <div class="acc-card" data-type="current" onclick="selectAccount(this,'current')">
+      <div class="acc-icon">🏢</div>
+      <div class="acc-name">Current Account</div>
+      <div class="acc-desc">For businesses. Unlimited transactions, no interest.</div>
+    </div>
+    <div class="acc-card" data-type="salary" onclick="selectAccount(this,'salary')">
+      <div class="acc-icon">💼</div>
+      <div class="acc-name">Salary Account</div>
+      <div class="acc-desc">Zero balance account for salaried employees.</div>
+      <div class="acc-badge badge-new">🆕 Zero Balance</div>
+    </div>
+    <div class="acc-card" data-type="fd" onclick="selectAccount(this,'fd')">
+      <div class="acc-icon">📈</div>
+      <div class="acc-name">Fixed Deposit</div>
+      <div class="acc-desc">High interest rates. Lock-in from 7 days to 10 years.</div>
+      <div class="acc-badge badge-premium">Up to 7.75% p.a.</div>
+    </div>
+    <div class="acc-card" data-type="rd" onclick="selectAccount(this,'rd')">
+      <div class="acc-icon">🪙</div>
+      <div class="acc-name">Recurring Deposit</div>
+      <div class="acc-desc">Save monthly. Build a corpus with guaranteed returns.</div>
+    </div>
+    <div class="acc-card" data-type="nri" onclick="selectAccount(this,'nri')">
+      <div class="acc-icon">✈️</div>
+      <div class="acc-name">NRI Account</div>
+      <div class="acc-desc">NRE/NRO accounts for Non-Resident Indians.</div>
+      <div class="acc-badge badge-premium">👑 Premium</div>
+    </div>
+  </div>
+  <div style="text-align:center; padding-bottom: 32px;">
+    <button class="btn btn-primary" style="display:inline-flex; width:auto; padding: 14px 40px;" onclick="startApplication()" id="startBtn">
+      Proceed to Open Account →
+    </button>
+  </div>
+</div>
+
+<!-- ══════════════ APPLICATION FORM ══════════════ -->
+<div id="applicationSection" class="hidden">
+  <div class="stepper-wrap">
+
+    <!-- Progress Bar -->
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressFill" style="width:20%"></div>
+    </div>
+
+    <!-- Stepper -->
+    <div class="stepper" id="stepper">
+      <div class="step active" data-step="1">
+        <div class="step-num">1</div>
+        <div class="step-label">Mobile Verify</div>
+      </div>
+      <div class="step" data-step="2">
+        <div class="step-num">2</div>
+        <div class="step-label">Personal Info</div>
+      </div>
+      <div class="step" data-step="3">
+        <div class="step-num">3</div>
+        <div class="step-label">KYC & Docs</div>
+      </div>
+      <div class="step" data-step="4">
+        <div class="step-num">4</div>
+        <div class="step-label">Bank Details</div>
+      </div>
+      <div class="step" data-step="5">
+        <div class="step-num">5</div>
+        <div class="step-label">Review</div>
+      </div>
+    </div>
+
+    <!-- ── STEP 1: Mobile Verification ── -->
+    <div class="form-card" id="step1">
+      <div class="form-section-title">📱 Mobile Number Verification</div>
+      <div class="form-section-sub">We'll send a one-time password (OTP) to verify your mobile number.</div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name <span class="req">*</span></label>
+          <input type="text" id="firstName" placeholder="Ramesh" />
+          <div class="error-msg hidden" id="err-firstName">Please enter your first name</div>
+        </div>
+        <div class="form-group">
+          <label>Last Name <span class="req">*</span></label>
+          <input type="text" id="lastName" placeholder="Kumar" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Mobile Number <span class="req">*</span></label>
+        <div class="phone-wrap">
+          <div class="phone-flag">🇮🇳 +91</div>
+          <input type="tel" id="mobileNumber" placeholder="9876543210" maxlength="10"
+            oninput="this.value=this.value.replace(/\D/g,'')" />
+        </div>
+        <div class="error-msg hidden" id="err-mobile">Please enter a valid 10-digit mobile number</div>
+      </div>
+
+      <div id="sendOtpArea">
+        <button class="send-otp-btn" onclick="sendOTP()">
+          📤 Send OTP to Mobile
+        </button>
+      </div>
+
+      <!-- OTP Section (shown after sending OTP) -->
+      <div class="otp-section hidden" id="otpSection">
+        <h3>🔐 Enter OTP</h3>
+        <p id="otpSentMsg">OTP sent to +91 <strong id="otpPhone"></strong>. Valid for <span id="countdown">5:00</span></p>
+        <div class="otp-inputs">
+          <input type="text" maxlength="1" class="otp-digit" id="otp1" oninput="otpInput(this,null,'otp2')" />
+          <input type="text" maxlength="1" class="otp-digit" id="otp2" oninput="otpInput(this,'otp1','otp3')" />
+          <input type="text" maxlength="1" class="otp-digit" id="otp3" oninput="otpInput(this,'otp2','otp4')" />
+          <input type="text" maxlength="1" class="otp-digit" id="otp4" oninput="otpInput(this,'otp3','otp5')" />
+          <input type="text" maxlength="1" class="otp-digit" id="otp5" oninput="otpInput(this,'otp4','otp6')" />
+          <input type="text" maxlength="1" class="otp-digit" id="otp6" oninput="otpInput(this,'otp5',null)" />
+        </div>
+        <div class="otp-timer">
+          Didn't receive OTP? <button class="otp-resend" id="resendBtn" onclick="resendOTP()" disabled>Resend OTP</button>
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn btn-outline" onclick="goBack()">← Back</button>
+        <button class="btn btn-primary" onclick="verifyOTP()" id="verifyBtn">Verify & Continue →</button>
+      </div>
+    </div>
+
+    <!-- ── STEP 2: Personal Information ── -->
+    <div class="form-card hidden" id="step2">
+      <div class="form-section-title">👤 Personal Information</div>
+      <div class="form-section-sub">Provide your personal details as per government ID.</div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Date of Birth <span class="req">*</span></label>
+          <input type="date" id="dob" max="" />
+        </div>
+        <div class="form-group">
+          <label>Gender <span class="req">*</span></label>
+          <select id="gender">
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Transgender</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Father's Name <span class="req">*</span></label>
+          <input type="text" id="fatherName" placeholder="Suresh Kumar" />
+        </div>
+        <div class="form-group">
+          <label>Mother's Name <span class="req">*</span></label>
+          <input type="text" id="motherName" placeholder="Sunita Devi" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Marital Status</label>
+        <select id="marital">
+          <option value="">Select Status</option>
+          <option>Single</option>
+          <option>Married</option>
+          <option>Divorced</option>
+          <option>Widowed</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Occupation <span class="req">*</span></label>
+        <select id="occupation">
+          <option value="">Select Occupation</option>
+          <option>Salaried – Private Sector</option>
+          <option>Salaried – Government / PSU</option>
+          <option>Self Employed – Business</option>
+          <option>Self Employed – Professional</option>
+          <option>Student</option>
+          <option>Housewife / Homemaker</option>
+          <option>Retired</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Annual Income</label>
+          <select id="income">
+            <option value="">Select Range</option>
+            <option>Below ₹1 Lakh</option>
+            <option>₹1 – 5 Lakh</option>
+            <option>₹5 – 10 Lakh</option>
+            <option>₹10 – 25 Lakh</option>
+            <option>Above ₹25 Lakh</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="email" placeholder="ramesh@example.com" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Permanent Address <span class="req">*</span></label>
+        <textarea id="address" rows="3" placeholder="House No., Street, Area..."></textarea>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>City <span class="req">*</span></label>
+          <input type="text" id="city" placeholder="New Delhi" />
+        </div>
+        <div class="form-group">
+          <label>State <span class="req">*</span></label>
+          <select id="state">
+            <option value="">Select State</option>
+            <option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option>
+            <option>Bihar</option><option>Chhattisgarh</option><option>Goa</option>
+            <option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option>
+            <option>Jharkhand</option><option>Karnataka</option><option>Kerala</option>
+            <option>Madhya Pradesh</option><option>Maharashtra</option><option>Manipur</option>
+            <option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option>
+            <option>Odisha</option><option>Punjab</option><option>Rajasthan</option>
+            <option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option>
+            <option>Tripura</option><option>Uttar Pradesh</option><option>Uttarakhand</option>
+            <option>West Bengal</option><option>Delhi</option><option>Chandigarh</option>
+            <option>J&amp;K</option><option>Ladakh</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>PIN Code <span class="req">*</span></label>
+          <input type="text" id="pincode" placeholder="110001" maxlength="6" oninput="this.value=this.value.replace(/\D/g,'')" />
+        </div>
+        <div class="form-group">
+          <label>Nationality</label>
+          <select id="nationality">
+            <option>Indian</option>
+            <option>NRI (Non-Resident Indian)</option>
+            <option>OCI Card Holder</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn btn-outline" onclick="goToStep(1)">← Back</button>
+        <button class="btn btn-primary" onclick="goToStep(3)">Continue →</button>
+      </div>
+    </div>
+
+    <!-- ── STEP 3: KYC & Documents ── -->
+    <div class="form-card hidden" id="step3">
+      <div class="form-section-title">📋 KYC & Document Upload</div>
+      <div class="form-section-sub">Upload clear, colour scans of your documents. Max 5 MB each. JPG, PNG or PDF.</div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>ID Proof Type <span class="req">*</span></label>
+          <select id="idProofType">
+            <option value="">Select ID Proof</option>
+            <option>Aadhaar Card</option>
+            <option>PAN Card</option>
+            <option>Voter ID</option>
+            <option>Passport</option>
+            <option>Driving Licence</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>ID Number <span class="req">*</span></label>
+          <input type="text" id="idNumber" placeholder="XXXX-XXXX-XXXX" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Upload ID Proof <span class="req">*</span></label>
+        <div class="upload-zone" id="idZone" onclick="document.getElementById('idFile').click()" ondragover="dragOver(event,'idZone')" ondragleave="dragLeave('idZone')" ondrop="dropFile(event,'idFile','idZone')">
+          <input type="file" id="idFile" accept=".jpg,.jpeg,.png,.pdf" onchange="fileChosen('idFile','idFileInfo')" />
+          <div class="upload-icon">📄</div>
+          <p><span class="link">Click to upload</span> or drag & drop</p>
+          <p style="font-size:12px;margin-top:4px;">JPG, PNG, PDF – Max 5 MB</p>
+        </div>
+        <div id="idFileInfo"></div>
+      </div>
+
+      <div class="form-group">
+        <label>Address Proof Type <span class="req">*</span></label>
+        <select id="addrProofType">
+          <option value="">Select Address Proof</option>
+          <option>Aadhaar Card</option>
+          <option>Voter ID</option>
+          <option>Passport</option>
+          <option>Utility Bill (Electricity / Water / Gas)</option>
+          <option>Rent Agreement</option>
+          <option>Bank Statement</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Upload Address Proof <span class="req">*</span></label>
+        <div class="upload-zone" id="addrZone" onclick="document.getElementById('addrFile').click()" ondragover="dragOver(event,'addrZone')" ondragleave="dragLeave('addrZone')" ondrop="dropFile(event,'addrFile','addrZone')">
+          <input type="file" id="addrFile" accept=".jpg,.jpeg,.png,.pdf" onchange="fileChosen('addrFile','addrFileInfo')" />
+          <div class="upload-icon">🏠</div>
+          <p><span class="link">Click to upload</span> or drag & drop</p>
+        </div>
+        <div id="addrFileInfo"></div>
+      </div>
+
+      <div class="form-group">
+        <label>Upload Passport-size Photo <span class="req">*</span></label>
+        <div class="upload-zone" id="photoZone" onclick="document.getElementById('photoFile').click()" ondragover="dragOver(event,'photoZone')" ondragleave="dragLeave('photoZone')" ondrop="dropFile(event,'photoFile','photoZone')">
+          <input type="file" id="photoFile" accept=".jpg,.jpeg,.png" onchange="fileChosen('photoFile','photoFileInfo')" />
+          <div class="upload-icon">🤳</div>
+          <p><span class="link">Click to upload</span> or drag & drop</p>
+          <p style="font-size:12px;margin-top:4px;">White background, formal attire. JPG / PNG – Max 2 MB</p>
+        </div>
+        <div id="photoFileInfo"></div>
+      </div>
+
+      <div class="form-group">
+        <label>PAN Card Number <span class="req">*</span></label>
+        <input type="text" id="panNumber" placeholder="ABCDE1234F" maxlength="10" style="text-transform:uppercase" oninput="this.value=this.value.toUpperCase()" />
+      </div>
+
+      <div class="btn-row">
+        <button class="btn btn-outline" onclick="goToStep(2)">← Back</button>
+        <button class="btn btn-primary" onclick="goToStep(4)">Continue →</button>
+      </div>
+    </div>
+
+    <!-- ── STEP 4: Bank Preferences ── -->
+    <div class="form-card hidden" id="step4">
+      <div class="form-section-title">🏦 Account & Banking Preferences</div>
+      <div class="form-section-sub">Set up your account preferences and banking options.</div>
+
+      <div class="form-group">
+        <label>Preferred Branch <span class="req">*</span></label>
+        <select id="branch">
+          <option value="">Select Branch</option>
+          <option>New Delhi – Main Branch</option>
+          <option>Mumbai – Nariman Point</option>
+          <option>Bengaluru – MG Road</option>
+          <option>Chennai – Anna Salai</option>
+          <option>Kolkata – Park Street</option>
+          <option>Hyderabad – Banjara Hills</option>
+          <option>Pune – FC Road</option>
+          <option>Ahmedabad – CG Road</option>
+          <option>Jaipur – MI Road</option>
+          <option>Udaipur – Hiran Magri</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Debit Card Type</label>
+          <select id="debitCard">
+            <option>Rupay Classic</option>
+            <option>Rupay Platinum</option>
+            <option>Visa Classic</option>
+            <option>Visa Platinum</option>
+            <option>MasterCard Standard</option>
+            <option>No Debit Card</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Internet Banking</label>
+          <select id="netBanking">
+            <option>Yes – Activate Now</option>
+            <option>No – Activate Later</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Mobile Banking (PNB ONE)</label>
+          <select id="mobileBanking">
+            <option>Yes – Activate Now</option>
+            <option>No – Activate Later</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>SMS Alerts</label>
+          <select id="smsAlerts">
+            <option>Yes – Activate (Free for 6 months)</option>
+            <option>No Thanks</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Nomination – Nominee Name</label>
+        <input type="text" id="nomineeName" placeholder="Nominee full name" />
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Nominee Relation</label>
+          <select id="nomineeRelation">
+            <option value="">Select Relation</option>
+            <option>Spouse</option>
+            <option>Father</option>
+            <option>Mother</option>
+            <option>Son</option>
+            <option>Daughter</option>
+            <option>Brother</option>
+            <option>Sister</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Nominee Mobile</label>
+          <input type="tel" id="nomineeMobile" placeholder="9876543210" maxlength="10" oninput="this.value=this.value.replace(/\D/g,'')" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>How did you hear about us?</label>
+        <select id="source">
+          <option value="">Select Source</option>
+          <option>Bank Branch Visit</option>
+          <option>Google Search</option>
+          <option>Social Media</option>
+          <option>Friend / Family</option>
+          <option>Newspaper / TV Ad</option>
+          <option>Company / Employer</option>
+        </select>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn btn-outline" onclick="goToStep(3)">← Back</button>
+        <button class="btn btn-primary" onclick="goToStep(5)">Review Application →</button>
+      </div>
+    </div>
+
+    <!-- ── STEP 5: Review & Submit ── -->
+    <div class="form-card hidden" id="step5">
+      <div class="form-section-title">✅ Review Your Application</div>
+      <div class="form-section-sub">Please review all details carefully before submitting. Incorrect information may delay processing.</div>
+
+      <div class="review-section">
+        <div class="review-section-title">Account Details</div>
+        <table class="review-table">
+          <tr><td>Account Type</td><td id="rv-accType">—</td></tr>
+          <tr><td>Applicant Name</td><td id="rv-name">—</td></tr>
+          <tr><td>Mobile Number</td><td id="rv-mobile">—</td></tr>
+          <tr><td>Email</td><td id="rv-email">—</td></tr>
+        </table>
+      </div>
+
+      <div class="review-section">
+        <div class="review-section-title">Personal Details</div>
+        <table class="review-table">
+          <tr><td>Date of Birth</td><td id="rv-dob">—</td></tr>
+          <tr><td>Gender</td><td id="rv-gender">—</td></tr>
+          <tr><td>Father's Name</td><td id="rv-father">—</td></tr>
+          <tr><td>Occupation</td><td id="rv-occupation">—</td></tr>
+        </table>
+      </div>
+
+      <div class="review-section">
+        <div class="review-section-title">Address</div>
+        <table class="review-table">
+          <tr><td>Address</td><td id="rv-address">—</td></tr>
+          <tr><td>City / State / PIN</td><td id="rv-cityState">—</td></tr>
+        </table>
+      </div>
+
+      <div class="review-section">
+        <div class="review-section-title">KYC Information</div>
+        <table class="review-table">
+          <tr><td>ID Proof</td><td id="rv-idProof">—</td></tr>
+          <tr><td>ID Number</td><td id="rv-idNo">—</td></tr>
+          <tr><td>PAN Number</td><td id="rv-pan">—</td></tr>
+        </table>
+      </div>
+
+      <div class="review-section">
+        <div class="review-section-title">Banking Preferences</div>
+        <table class="review-table">
+          <tr><td>Branch</td><td id="rv-branch">—</td></tr>
+          <tr><td>Debit Card</td><td id="rv-debit">—</td></tr>
+          <tr><td>Internet Banking</td><td id="rv-netbank">—</td></tr>
+          <tr><td>Nominee</td><td id="rv-nominee">—</td></tr>
+        </table>
+      </div>
+
+      <!-- Terms & Conditions -->
+      <div style="margin-top:20px;">
+        <div class="checkbox-group">
+          <input type="checkbox" id="tc1" />
+          <label for="tc1">I confirm that all information provided is true and correct. I understand that providing false information is an offence under the Banking Regulation Act, 1949.</label>
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" id="tc2" />
+          <label for="tc2">I agree to the <a href="#" style="color:var(--pnb-blue)">Terms & Conditions</a>, <a href="#" style="color:var(--pnb-blue)">Privacy Policy</a>, and <a href="#" style="color:var(--pnb-blue)">Schedule of Charges</a> of Punjab National Bank.</label>
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" id="tc3" />
+          <label for="tc3">I consent to PNB using my data for KYC verification, regulatory reporting, and communication purposes.</label>
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn btn-outline" onclick="goToStep(4)">← Edit</button>
+        <button class="btn btn-success" onclick="submitApplication()">🎉 Submit Application</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══════════════ SUCCESS SCREEN ══════════════ -->
+<div id="successSection" class="hidden" style="padding: 36px 20px;">
+  <div class="success-card">
+    <div class="success-icon">🎊</div>
+    <h2>Application Submitted!</h2>
+    <p>Congratulations! Your PNB account application has been received successfully and is under processing.</p>
+    <div class="account-number-box">
+      <div class="label">Your Application Reference Number</div>
+      <div class="number" id="refNumber">PNB2026XXXXXX</div>
+    </div>
+    <p style="font-size:13px;">Your account number will be generated within <strong>2-4 working hours</strong> and sent to your registered mobile number.</p>
+    <div class="next-steps">
+      <h4>What happens next?</h4>
+      <div class="next-step-item"><div class="dot">1</div><div>Video KYC call will be scheduled on your registered mobile within 24 hours.</div></div>
+      <div class="next-step-item"><div class="dot">2</div><div>Account will be activated post successful KYC verification.</div></div>
+      <div class="next-step-item"><div class="dot">3</div><div>Debit card & cheque book will be dispatched to your registered address within 7 working days.</div></div>
+      <div class="next-step-item"><div class="dot">4</div><div>Download PNB ONE app to start banking immediately after activation.</div></div>
+    </div>
+    <button class="btn btn-primary" style="width:100%;margin-top:20px;justify-content:center;" onclick="resetAll()">Open Another Account</button>
+  </div>
+</div>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer class="footer">
+  <p>© 2026 Punjab National Bank | Regulated by Reserve Bank of India | DICGC Member</p>
+  <p style="margin-top:6px;"><a href="#">Privacy Policy</a> · <a href="#">Terms of Use</a> · <a href="#">Grievance Redressal</a> · <a href="#">RBI Ombudsman</a></p>
+</footer>
+
+<!-- ══════════════ TOAST CONTAINER ══════════════ -->
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- ══════════════ MODALS ══════════════ -->
+
+<!-- Settings Modal -->
+<div class="modal-overlay" id="modal-settings">
+  <div class="modal" style="position:relative;">
+    <button class="modal-close" onclick="closeModal('settings')">✕</button>
+    <h3>⚙️ Settings</h3>
+    <p>Customize your account opening experience.</p>
+    <div class="settings-section">
+      <h4>Appearance</h4>
+      <div class="settings-item">
+        <div class="settings-label">Dark Mode<small>Switch to dark theme</small></div>
+        <label class="toggle-switch">
+          <input type="checkbox" id="darkModeToggle" onchange="toggleTheme()" />
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+      <div class="settings-item">
+        <div class="settings-label">Language<small>Choose interface language</small></div>
+        <select style="width:auto;padding:6px 10px;font-size:13px;">
+          <option>English</option>
+          <option>हिंदी</option>
+          <option>বাংলা</option>
+          <option>தமிழ்</option>
+          <option>తెలుగు</option>
+        </select>
+      </div>
+    </div>
+    <div class="settings-section">
+      <h4>Notifications</h4>
+      <div class="settings-item">
+        <div class="settings-label">SMS Alerts<small>Receive status updates via SMS</small></div>
+        <label class="toggle-switch">
+          <input type="checkbox" checked />
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+      <div class="settings-item">
+        <div class="settings-label">Email Notifications<small>Receive email confirmations</small></div>
+        <label class="toggle-switch">
+          <input type="checkbox" checked />
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+    </div>
+    <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="closeModal('settings');showToast('Settings saved successfully!','success')">Save Settings</button>
+  </div>
+</div>
+
+<!-- Services Modal -->
+<div class="modal-overlay" id="modal-services">
+  <div class="modal" style="position:relative;">
+    <button class="modal-close" onclick="closeModal('services')">✕</button>
+    <h3>🏦 Our Services</h3>
+    <p>Punjab National Bank offers a comprehensive suite of banking services.</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;">
+      <div style="background:var(--surface2);border-radius:8px;padding:14px;text-align:center;font-size:13px;">💳<br>Debit & Credit Cards</div>
+      <div style="background:var(--surface2);border-radius:8px;padding:14px;text-align:center;font-size:13px;">🏠<br>Home Loans</div>
+      <div style="background:var(--surface2);border-radius:8px;padding:14px;text-align:center;font-size:13px;">🚗<br>Vehicle Loans</div>
+      <div style="background:var(--surface2);border-radius:8px;padding:14px;text-align:center;font-size:13px;">📱<br>PNB ONE App</div>
+      <div style="background:var(--surface2);border-radius:8px;padding:14px;text-align:center;font-size:13px;">🌐<br>Net Banking</div>
+      <div style="background:var(--surface2);border-radius:8px;padding:14px;text-align:center;font-size:13px;">🛡️<br>Insurance</div>
+      <div style="background:var(--surface2);border-radius:8px;padding:14px;text-align:center;font-size:13px;">📈<br>Investments</div>
+      <div style="background:var(--surface2);border-radius:8px;padding:14px;text-align:center;font-size:13px;">💰<br>Mutual Funds</div>
+    </div>
+  </div>
+</div>
+
+<!-- Branches Modal -->
+<div class="modal-overlay" id="modal-branches">
+  <div class="modal" style="position:relative;">
+    <button class="modal-close" onclick="closeModal('branches')">✕</button>
+    <h3>📍 Find Branch / ATM</h3>
+    <p>Locate nearest PNB branch or ATM across India.</p>
+    <div class="form-group" style="margin-top:16px;">
+      <input type="text" placeholder="Enter city, pincode or area..." style="margin-bottom:10px;" />
+      <button class="btn btn-primary" style="width:100%;justify-content:center;">🔍 Search</button>
+    </div>
+    <p style="font-size:13px;color:var(--text-muted);text-align:center;">PNB has 10,000+ branches and 13,000+ ATMs across India.</p>
+    <p style="font-size:13px;text-align:center;margin-top:8px;">📞 Toll Free: <strong>1800-180-2222</strong></p>
+  </div>
+</div>
+
+<!-- Help Modal -->
+<div class="modal-overlay" id="modal-help">
+  <div class="modal" style="position:relative;">
+    <button class="modal-close" onclick="closeModal('help')">✕</button>
+    <h3>🆘 Help & Support</h3>
+    <p>We're here to help you 24/7.</p>
+    <div style="margin-top:16px;">
+      <div style="background:var(--surface2);border-radius:8px;padding:14px;margin-bottom:10px;">
+        <div style="font-weight:600;margin-bottom:4px;">📞 Customer Care</div>
+        <div style="font-size:14px;color:var(--text-muted);">Toll Free: 1800-180-2222 (24×7)</div>
+      </div>
+      <div style="background:var(--surface2);border-radius:8px;padding:14px;margin-bottom:10px;">
+        <div style="font-weight:600;margin-bottom:4px;">📧 Email Support</div>
+        <div style="font-size:14px;color:var(--text-muted);">care@pnb.co.in</div>
+      </div>
+      <div style="background:var(--surface2);border-radius:8px;padding:14px;">
+        <div style="font-weight:600;margin-bottom:4px;">💬 Live Chat</div>
+        <div style="font-size:14px;color:var(--text-muted);">Available on PNB ONE App</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Interest Rates Modal -->
+<div class="modal-overlay" id="modal-rates">
+  <div class="modal" style="position:relative;max-height:80vh;overflow-y:auto;">
+    <button class="modal-close" onclick="closeModal('rates')">✕</button>
+    <h3>📈 Interest Rates (Effective 2026)</h3>
+    <p>Current PNB interest rates across products.</p>
+    <table style="width:100%;border-collapse:collapse;margin-top:16px;font-size:14px;">
+      <thead><tr style="background:var(--pnb-blue);color:#fff;">
+        <th style="padding:10px;text-align:left;border-radius:4px 0 0 4px;">Product</th>
+        <th style="padding:10px;text-align:right;border-radius:0 4px 4px 0;">Rate (p.a.)</th>
+      </tr></thead>
+      <tbody>
+        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px;">Savings Account</td><td style="padding:10px;text-align:right;color:var(--pnb-blue);font-weight:700;">2.70% – 3.00%</td></tr>
+        <tr style="border-bottom:1px solid var(--border);background:var(--surface2)"><td style="padding:10px;">FD 1–2 Years</td><td style="padding:10px;text-align:right;color:var(--pnb-blue);font-weight:700;">6.75%</td></tr>
+        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px;">FD 2–3 Years</td><td style="padding:10px;text-align:right;color:var(--pnb-blue);font-weight:700;">7.00%</td></tr>
+        <tr style="border-bottom:1px solid var(--border);background:var(--surface2)"><td style="padding:10px;">FD 3–5 Years</td><td style="padding:10px;text-align:right;color:var(--pnb-blue);font-weight:700;">7.25%</td></tr>
+        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px;">FD 5–10 Years</td><td style="padding:10px;text-align:right;color:var(--pnb-blue);font-weight:700;">7.50%</td></tr>
+        <tr style="border-bottom:1px solid var(--border);background:var(--surface2)"><td style="padding:10px;">Senior Citizen FD</td><td style="padding:10px;text-align:right;color:var(--step-done);font-weight:700;">Up to 7.75%</td></tr>
+        <tr><td style="padding:10px;">Recurring Deposit</td><td style="padding:10px;text-align:right;color:var(--pnb-blue);font-weight:700;">6.75% – 7.25%</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:12px;color:var(--text-muted);margin-top:12px;">* Rates subject to change. Check pnbindia.in for latest rates.</p>
+  </div>
+</div>
+
+<!-- EMI Calculator Modal -->
+<div class="modal-overlay" id="modal-calculator">
+  <div class="modal" style="position:relative;">
+    <button class="modal-close" onclick="closeModal('calculator')">✕</button>
+    <h3>🧮 EMI Calculator</h3>
+    <p>Calculate your monthly EMI for any loan.</p>
+    <div class="form-group" style="margin-top:16px;">
+      <label>Loan Amount (₹)</label>
+      <input type="number" id="emiLoan" placeholder="500000" oninput="calcEMI()" />
+    </div>
+    <div class="form-group">
+      <label>Interest Rate (% per year)</label>
+      <input type="number" id="emiRate" placeholder="8.5" step="0.1" oninput="calcEMI()" />
+    </div>
+    <div class="form-group">
+      <label>Tenure (Months)</label>
+      <input type="number" id="emiTenure" placeholder="60" oninput="calcEMI()" />
+    </div>
+    <div id="emiResult" style="background:var(--pnb-light);border-radius:8px;padding:16px;text-align:center;display:none;">
+      <div style="font-size:12px;color:var(--text-muted);margin-bottom:4px;">Monthly EMI</div>
+      <div id="emiAmount" style="font-size:28px;font-weight:900;color:var(--pnb-blue);">₹0</div>
+      <div id="emiBreakup" style="font-size:12px;color:var(--text-muted);margin-top:8px;"></div>
+    </div>
+  </div>
+</div>
+
+<!-- About Modal -->
+<div class="modal-overlay" id="modal-about">
+  <div class="modal" style="position:relative;">
+    <button class="modal-close" onclick="closeModal('about')">✕</button>
+    <h3>ℹ️ About Punjab National Bank</h3>
+    <div style="font-size:14px;color:var(--text-muted);line-height:1.7;margin-top:12px;">
+      <p style="margin-bottom:10px;"><strong>Punjab National Bank (PNB)</strong> is the second-largest public sector bank in India, founded on 19 May 1894 in Lahore. Currently headquartered in New Delhi, PNB is one of India's oldest and most trusted banks.</p>
+      <p style="margin-bottom:10px;">With over <strong>10,000 branches</strong> and <strong>13,000+ ATMs</strong> across the country, PNB serves millions of customers every day. The bank offers a comprehensive portfolio of banking and financial services.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;">
+        <div style="background:var(--surface2);border-radius:6px;padding:12px;text-align:center;"><strong style="font-size:18px;color:var(--pnb-blue);">130+</strong><br><small>Years of Service</small></div>
+        <div style="background:var(--surface2);border-radius:6px;padding:12px;text-align:center;"><strong style="font-size:18px;color:var(--pnb-blue);">10,000+</strong><br><small>Branches</small></div>
+        <div style="background:var(--surface2);border-radius:6px;padding:12px;text-align:center;"><strong style="font-size:18px;color:var(--pnb-blue);">180M+</strong><br><small>Customers</small></div>
+        <div style="background:var(--surface2);border-radius:6px;padding:12px;text-align:center;"><strong style="font-size:18px;color:var(--pnb-blue);">13,000+</strong><br><small>ATMs</small></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ JAVASCRIPT ══════════════ -->
+<script>
+  /* ─── State ─── */
+  let currentStep = 0;
+  let selectedAccountType = '';
+  let otpSent = false;
+  let generatedOTP = '';
+  let otpVerified = false;
+  let timerInterval = null;
+  let isDark = false;
+  let isHindi = false;
+
+  /* ─── Account Selection ─── */
+  function selectAccount(el, type) {
+    document.querySelectorAll('.acc-card').forEach(c => c.classList.remove('selected'));
+    el.classList.add('selected');
+    selectedAccountType = type;
+    document.getElementById('startBtn').style.background = '#27ae60';
+  }
+
+  function startApplication() {
+    if (!selectedAccountType) {
+      showToast('⚠️ Please select an account type first!', 'error');
+      return;
+    }
+    document.getElementById('accountTypeSection').classList.add('hidden');
+    document.getElementById('applicationSection').classList.remove('hidden');
+    goToStep(1);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  /* ─── OTP Logic ─── */
+  function sendOTP() {
+    const mobile = document.getElementById('mobileNumber').value.trim();
+    const fname = document.getElementById('firstName').value.trim();
+    if (!fname) { showToast('⚠️ Please enter your name first', 'error'); return; }
+    if (!/^\d{10}$/.test(mobile)) {
+      document.getElementById('err-mobile').classList.remove('hidden');
+      document.getElementById('mobileNumber').classList.add('error');
+      showToast('⚠️ Please enter a valid 10-digit mobile number', 'error');
+      return;
+    }
+    document.getElementById('err-mobile').classList.add('hidden');
+    document.getElementById('mobileNumber').classList.remove('error');
+
+    // Generate 6-digit OTP
+    generatedOTP = Math.floor(100000 + Math.random() * 900000).toString();
+    console.log('🔐 OTP for testing:', generatedOTP); // Visible in console for demo
+
+    document.getElementById('otpPhone').textContent = mobile;
+    document.getElementById('otpSection').classList.remove('hidden');
+    document.getElementById('sendOtpArea').innerHTML = `<p style="font-size:13px;color:var(--text-muted)">📱 OTP sent to +91 ${mobile} <button onclick="changeNumber()" style="background:none;border:none;color:var(--pnb-blue);font-weight:600;cursor:pointer;font-size:13px;">Change</button></p>`;
+    otpSent = true;
+
+    showToast(`✅ OTP sent to +91 ${mobile} (Demo: ${generatedOTP})`, 'success');
+    startCountdown(300);
+    document.getElementById('otp1').focus();
+  }
+
+  function changeNumber() {
+    document.getElementById('otpSection').classList.add('hidden');
+    document.getElementById('sendOtpArea').innerHTML = `<button class="send-otp-btn" onclick="sendOTP()">📤 Send OTP to Mobile</button>`;
+    clearOTPInputs();
+    clearInterval(timerInterval);
+    otpSent = false;
+  }
+
+  function otpInput(el, prevId, nextId) {
+    el.value = el.value.replace(/\D/g,'');
+    if (el.value && nextId) document.getElementById(nextId).focus();
+    if (!el.value && prevId) document.getElementById(prevId).focus();
+    // Auto-verify when all 6 entered
+    const full = getOTP();
+    if (full.length === 6) verifyOTP();
+  }
+
+  function getOTP() {
+    return ['otp1','otp2','otp3','otp4','otp5','otp6'].map(id => document.getElementById(id).value).join('');
+  }
+
+  function clearOTPInputs() {
+    ['otp1','otp2','otp3','otp4','otp5','otp6'].forEach(id => { document.getElementById(id).value = ''; });
+  }
+
+  function verifyOTP() {
+    if (!otpSent) { showToast('⚠️ Please send OTP first', 'error'); return; }
+    const entered = getOTP();
+    if (entered.length < 6) { showToast('⚠️ Please enter the complete 6-digit OTP', 'error'); return; }
+    if (entered === generatedOTP) {
+      otpVerified = true;
+      clearInterval(timerInterval);
+      showToast('✅ Mobile number verified successfully!', 'success');
+      setTimeout(() => goToStep(2), 600);
+    } else {
+      showToast('❌ Incorrect OTP. Please try again.', 'error');
+      clearOTPInputs();
+      document.getElementById('otp1').focus();
+      ['otp1','otp2','otp3','otp4','otp5','otp6'].forEach(id => {
+        const el = document.getElementById(id);
+        el.style.borderColor = 'var(--pnb-red)';
+        setTimeout(() => el.style.borderColor = '', 1500);
+      });
+    }
+  }
+
+  function startCountdown(seconds) {
+    clearInterval(timerInterval);
+    document.getElementById('resendBtn').disabled = true;
+    timerInterval = setInterval(() => {
+      const el = document.getElementById('countdown');
+      if (!el) { clearInterval(timerInterval); return; }
+      const m = Math.floor(seconds / 60), s = seconds % 60;
+      el.textContent = `${m}:${s.toString().padStart(2,'0')}`;
+      seconds--;
+      if (seconds < 0) {
+        clearInterval(timerInterval);
+        el.textContent = 'Expired';
+        document.getElementById('resendBtn').disabled = false;
+      }
+    }, 1000);
+  }
+
+  function resendOTP() {
+    clearOTPInputs();
+    generatedOTP = Math.floor(100000 + Math.random() * 900000).toString();
+    console.log('🔐 New OTP:', generatedOTP);
+    showToast(`✅ New OTP sent! (Demo: ${generatedOTP})`, 'success');
+    startCountdown(300);
+    document.getElementById('resendBtn').disabled = true;
+    document.getElementById('otp1').focus();
+  }
+
+  /* ─── Step Navigation ─── */
+  function goToStep(n) {
+    if (n === 1 && !document.getElementById('step1').classList.contains('hidden')) return;
+
+    // Hide all steps
+    for (let i = 1; i <= 5; i++) {
+      document.getElementById('step' + i).classList.add('hidden');
+    }
+    document.getElementById('step' + n).classList.remove('hidden');
+    currentStep = n;
+
+    // Update stepper
+    const steps = document.querySelectorAll('.step');
+    steps.forEach((s, i) => {
+      s.classList.remove('active', 'done');
+      if (i + 1 < n) s.classList.add('done');
+      if (i + 1 === n) s.classList.add('active');
+    });
+
+    // Progress bar
+    document.getElementById('progressFill').style.width = ((n / 5) * 100) + '%';
+
+    // Populate review
+    if (n === 5) populateReview();
+
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function goBack() {
+    document.getElementById('applicationSection').classList.add('hidden');
+    document.getElementById('accountTypeSection').classList.remove('hidden');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  /* ─── Review Population ─── */
+  const accNames = { savings: 'Savings Account', current: 'Current Account', salary: 'Salary Account (Zero Balance)', fd: 'Fixed Deposit', rd: 'Recurring Deposit', nri: 'NRI Account' };
+
+  function populateReview() {
+    const g = id => document.getElementById(id)?.value || '—';
+    document.getElementById('rv-accType').textContent = accNames[selectedAccountType] || selectedAccountType;
+    document.getElementById('rv-name').textContent = (g('firstName') + ' ' + g('lastName')).trim() || '—';
+    document.getElementById('rv-mobile').textContent = g('mobileNumber') ? '+91 ' + g('mobileNumber') : '—';
+    document.getElementById('rv-email').textContent = g('email') || '—';
+    document.getElementById('rv-dob').textContent = g('dob') ? new Date(g('dob')).toLocaleDateString('en-IN', {day:'2-digit',month:'long',year:'numeric'}) : '—';
+    document.getElementById('rv-gender').textContent = g('gender') || '—';
+    document.getElementById('rv-father').textContent = g('fatherName') || '—';
+    document.getElementById('rv-occupation').textContent = g('occupation') || '—';
+    document.getElementById('rv-address').textContent = g('address') || '—';
+    document.getElementById('rv-cityState').textContent = [g('city'), g('state'), g('pincode')].filter(x => x !== '—' && x).join(', ') || '—';
+    document.getElementById('rv-idProof').textContent = g('idProofType') || '—';
+    document.getElementById('rv-idNo').textContent = g('idNumber') || '—';
+    document.getElementById('rv-pan').textContent = g('panNumber') || '—';
+    document.getElementById('rv-branch').textContent = g('branch') || '—';
+    document.getElementById('rv-debit').textContent = g('debitCard') || '—';
+    document.getElementById('rv-netbank').textContent = g('netBanking') || '—';
+    document.getElementById('rv-nominee').textContent = g('nomineeName') ? g('nomineeName') + (g('nomineeRelation') !== '—' ? ' (' + g('nomineeRelation') + ')' : '') : '—';
+  }
+
+  /* ─── Submit ─── */
+  function submitApplication() {
+    if (!document.getElementById('tc1').checked || !document.getElementById('tc2').checked || !document.getElementById('tc3').checked) {
+      showToast('⚠️ Please accept all terms and conditions to proceed', 'error');
+      return;
+    }
+    const ref = 'PNB2026' + Math.floor(100000 + Math.random() * 900000);
+    document.getElementById('refNumber').textContent = ref;
+    document.getElementById('applicationSection').classList.add('hidden');
+    document.getElementById('successSection').classList.remove('hidden');
+    showToast('🎉 Application submitted successfully!', 'success');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function resetAll() {
+    document.getElementById('successSection').classList.add('hidden');
+    document.getElementById('accountTypeSection').classList.remove('hidden');
+    document.querySelectorAll('.acc-card').forEach(c => c.classList.remove('selected'));
+    selectedAccountType = '';
+    otpVerified = false;
+    otpSent = false;
+    clearOTPInputs();
+    clearInterval(timerInterval);
+    document.getElementById('otpSection').classList.add('hidden');
+    document.getElementById('sendOtpArea').innerHTML = `<button class="send-otp-btn" onclick="sendOTP()">📤 Send OTP to Mobile</button>`;
+    // Reset form fields
+    document.querySelectorAll('input:not([type=checkbox]):not([type=file]), select, textarea').forEach(el => { el.value = ''; });
+    document.querySelectorAll('[type=checkbox]').forEach(el => { el.checked = false; });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  /* ─── File Upload ─── */
+  function fileChosen(inputId, infoId) {
+    const file = document.getElementById(inputId).files[0];
+    if (!file) return;
+    const info = document.getElementById(infoId);
+    info.innerHTML = `<div class="uploaded-file">📎 ${file.name} <span style="color:var(--text-muted);font-size:11px;">(${(file.size/1024).toFixed(0)} KB)</span><span class="remove" onclick="removeFile('${inputId}','${infoId}')">✕</span></div>`;
+    showToast(`✅ "${file.name}" uploaded!`, 'success');
+  }
+
+  function removeFile(inputId, infoId) {
+    document.getElementById(inputId).value = '';
+    document.getElementById(infoId).innerHTML = '';
+  }
+
+  function dragOver(e, zoneId) { e.preventDefault(); document.getElementById(zoneId).classList.add('dragover'); }
+  function dragLeave(zoneId) { document.getElementById(zoneId).classList.remove('dragover'); }
+  function dropFile(e, inputId, zoneId) {
+    e.preventDefault();
+    dragLeave(zoneId);
+    const file = e.dataTransfer.files[0];
+    if (file) {
+      const dt = new DataTransfer();
+      dt.items.add(file);
+      document.getElementById(inputId).files = dt.files;
+      fileChosen(inputId, inputId.replace('File','FileInfo'));
+    }
+  }
+
+  /* ─── Theme ─── */
+  function toggleTheme() {
+    isDark = !isDark;
+    document.documentElement.setAttribute('data-theme', isDark ? 'dark' : '');
+    document.getElementById('themeBtn').textContent = isDark ? '☀️' : '🌙';
+    const toggle = document.getElementById('darkModeToggle');
+    if (toggle) toggle.checked = isDark;
+    showToast(isDark ? '🌙 Dark mode enabled' : '☀️ Light mode enabled');
+  }
+
+  /* ─── Language Toggle ─── */
+  function toggleLang() {
+    isHindi = !isHindi;
+    document.querySelector('.nav-lang').textContent = isHindi ? '🌐 English' : '🌐 हिंदी';
+    showToast(isHindi ? '🌐 Hindi mode (Demo)' : '🌐 English mode');
+  }
+
+  /* ─── Dots Menu ─── */
+  function toggleDotsMenu() {
+    document.getElementById('dotsMenu').classList.toggle('open');
+  }
+  document.addEventListener('click', e => {
+    const menu = document.getElementById('dotsMenu');
+    if (!e.target.closest('.dots-btn') && !e.target.closest('.dots-menu')) {
+      menu.classList.remove('open');
+    }
+  });
+
+  /* ─── Modals ─── */
+  function openModal(name) {
+    document.getElementById('dotsMenu').classList.remove('open');
+    document.getElementById('modal-' + name).classList.add('open');
+  }
+  function closeModal(name) {
+    document.getElementById('modal-' + name).classList.remove('open');
+  }
+  // Close modal on overlay click
+  document.querySelectorAll('.modal-overlay').forEach(overlay => {
+    overlay.addEventListener('click', e => {
+      if (e.target === overlay) {
+        overlay.classList.remove('open');
+      }
+    });
+  });
+
+  /* ─── EMI Calculator ─── */
+  function calcEMI() {
+    const p = parseFloat(document.getElementById('emiLoan').value);
+    const r = parseFloat(document.getElementById('emiRate').value) / 12 / 100;
+    const n = parseInt(document.getElementById('emiTenure').value);
+    const res = document.getElementById('emiResult');
+    if (p && r && n) {
+      const emi = p * r * Math.pow(1+r,n) / (Math.pow(1+r,n)-1);
+      const total = emi * n;
+      const interest = total - p;
+      res.style.display = 'block';
+      document.getElementById('emiAmount').textContent = '₹' + Math.round(emi).toLocaleString('en-IN');
+      document.getElementById('emiBreakup').textContent = `Total Payment: ₹${Math.round(total).toLocaleString('en-IN')} | Interest: ₹${Math.round(interest).toLocaleString('en-IN')}`;
+    }
+  }
+
+  /* ─── Toast ─── */
+  function showToast(msg, type = '') {
+    const container = document.getElementById('toastContainer');
+    const icons = { success: '✅', error: '❌', '': 'ℹ️' };
+    const toast = document.createElement('div');
+    toast.className = 'toast ' + type;
+    toast.innerHTML = `<span>${icons[type] || 'ℹ️'}</span><span>${msg}</span>`;
+    container.appendChild(toast);
+    setTimeout(() => { toast.style.opacity = '0'; toast.style.transform = 'translateX(60px)'; toast.style.transition = '0.3s'; setTimeout(() => toast.remove(), 350); }, 4000);
+  }
+
+  /* ─── Init ─── */
+  document.getElementById('dob').max = new Date(new Date().setFullYear(new Date().getFullYear() - 18)).toISOString().split('T')[0];
+</script>
+
+</body>
+</html>
